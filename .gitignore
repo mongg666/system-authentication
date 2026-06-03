@@ -1,0 +1,46 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.egg-info/
+
+# База данных SQLite
+db.sqlite3
+
+# Файлы, специфичные для IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Секретный ключ Django (не должен попадать в репозиторий)
+# Если будете выносить SECRET_KEY в отдельный файл, раскомментируйте:
+# secret.txt
+# .env
+
+# Файлы статики и медиа (если будут собираться)
+/staticfiles/
+/media/
+
+# Логи
+*.log
+
+# Резервные копии
+*.bak
+*.sql
